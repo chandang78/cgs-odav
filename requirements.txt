@@ -1,0 +1,7 @@
+# CV
+#opencv-python-headless==4.13.0.92
+
+# Dashboard
+streamlit
+pandas
+plotly

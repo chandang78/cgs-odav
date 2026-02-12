@@ -1,0 +1,18 @@
+path: /app/data/bdd_yolo_subset
+
+train: images/train
+val: images/val
+
+nc: 10
+
+names:
+  0: car
+  1: bus
+  2: train
+  3: person
+  4: rider
+  5: traffic light
+  6: traffic sign
+  7: truck
+  8: bike
+  9: motor
